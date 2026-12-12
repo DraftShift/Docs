@@ -26,6 +26,12 @@ regions:
       description: ""
       url: https://store.isiks.tech/
       product_url: https://store.isiks.tech/collections/toolchanger
+    BeeSpeed Machine:
+      is_sponsor: false
+      logo_url: https://beespeedmachine.com/beespeed-logo.png
+      description: ""
+      url: https://beespeedmachine.com
+      product_url: https://beespeedmachine.com/shop/stealthchanger
   ca:
      Bobcat 3D:
       is_sponsor: false
