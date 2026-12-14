@@ -1,4 +1,4 @@
-collected_at: '2026-12-07T10:49:19.751815'
+collected_at: '2026-12-14T16:39:26.051234'
 organization: DraftShift
 repositories:
 - name: StealthChanger
@@ -2942,8 +2942,8 @@ repositories:
       - https://raw.githubusercontent.com/DraftShift/StealthChanger/main/UserMods/voney/AntHead/HGX-Lite_Adaptor/AntHead_HGX_Adaptor_Plate.step
       - https://raw.githubusercontent.com/DraftShift/StealthChanger/main/UserMods/voney/AntHead/HGX-Lite_Adaptor/Anthead_Backplate_HGX_Lite.step
       code: []
-  head_commit: 50e3c769297b273ac390fb33b455aa7f4dfe3099
-  last_scanned: '2026-02-23T04:16:25.465579'
+  head_commit: 2bbd25f99a248e0e64e1e6cac0359db6f65a412f
+  last_scanned: '2026-12-14T16:39:24.882916'
 - name: ModularDock
   url: https://github.com/DraftShift/ModularDock
   has_usermods: true
